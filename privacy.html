@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy · Echoes of Light (流光回响)</title>
+  <style>
+    :root {
+      --bg: #0f1722;
+      --surface: #162131;
+      --border: rgba(245, 207, 134, 0.24);
+      --gold: #f5cf86;
+      --text: #faf6ec;
+      --muted: rgba(250, 246, 236, 0.72);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 18px 64px;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      background: radial-gradient(circle at top, #1b283c 0%, var(--bg) 62%);
+      color: var(--text);
+      line-height: 1.68;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 32px;
+    }
+    .eyebrow {
+      font-size: 0.78rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 8px;
+    }
+    h1 {
+      font-family: Georgia, "Songti SC", serif;
+      font-weight: 500;
+      font-size: 2rem;
+      margin: 0 0 8px;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .lang-nav {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 18px;
+    }
+    .lang-nav a {
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.88rem;
+      padding: 7px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.05);
+    }
+    .lang-nav a:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+    section.card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 26px 24px;
+      margin-bottom: 24px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
+    }
+    h2 {
+      font-family: Georgia, "Songti SC", serif;
+      font-weight: 500;
+      font-size: 1.35rem;
+      color: var(--gold);
+      margin-top: 0;
+    }
+    h3 {
+      font-size: 1rem;
+      margin: 20px 0 6px;
+      color: var(--text);
+    }
+    p, li {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0;
+    }
+    a {
+      color: var(--gold);
+    }
+    footer {
+      text-align: center;
+      font-size: 0.86rem;
+      color: var(--muted);
+      margin-top: 32px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="eyebrow">Echoes of Light · 流光回响</div>
+      <h1>Privacy Policy · 隐私政策</h1>
+      <div class="meta">Effective Date / 生效日期: December 2026</div>
+      <nav class="lang-nav" aria-label="Language switch">
+        <a href="#en">English</a>
+        <a href="#zh">简体中文</a>
+        <a href="support.html">Support / 技术支持</a>
+      </nav>
+    </header>
+
+    <section id="en" class="card">
+      <h2>English — Privacy Policy</h2>
+      <p><strong>Echoes of Light</strong> is a standalone offline architectural light-and-sound puzzle game for iOS and iPadOS. We believe calm games should respect your solitude and privacy completely.</p>
+
+      <h3>1. Zero Personal Data Collection</h3>
+      <p>Echoes of Light does <strong>not</strong> require an account, does <strong>not</strong> collect, transmit, rent, or sell any personal data, and contains <strong>zero</strong> third-party analytics, advertising, crash-tracking, or profiling SDKs.</p>
+
+      <h3>2. Local On-Device Storage Only</h3>
+      <ul>
+        <li>Your cleared puzzle progress, best move counts, mid-level resume state, and audio/haptics/language preferences are stored exclusively on your device using Apple's standard <code>UserDefaults</code> API (Declared Reason <code>CA92.1</code>).</li>
+        <li>Uninstalling the app removes this local data from your device.</li>
+      </ul>
+
+      <h3>3. In-App Purchases (Apple StoreKit 2)</h3>
+      <p>The first 10 levels (1-1–2-2) are free to play. Unlocking the remaining 70 levels (<code>com.cairn.refractionsoundscape.fullunlock</code>) and restoring purchases are processed directly and exclusively by Apple through <strong>StoreKit 2</strong>. We never receive or store your Apple ID, payment method, or billing address.</p>
+
+      <h3>4. Local WAV Soundscape Export</h3>
+      <p>When you choose to export a stereo WAV soundscape loop (up to 22 seconds), the audio file is synthesized locally in a temporary directory on your device and handed to the native iOS Share Sheet solely at your request. Nothing is uploaded anywhere unless you choose a destination in the iOS Share Sheet.</p>
+
+      <h3>5. Children's Privacy &amp; No Tracking</h3>
+      <p>Echoes of Light performs no cross-app or cross-site tracking (<code>NSPrivacyTracking = false</code>) and collects no data from users of any age.</p>
+
+      <h3>6. Contact</h3>
+      <p>If you have any questions about this Privacy Policy, please visit our <a href="support.html">Support Page</a> or contact us at <a href="mailto:support@cairnstudio.app">support@cairnstudio.app</a>.</p>
+    </section>
+
+    <section id="zh" class="card" lang="zh-Hans">
+      <h2>简体中文 — 隐私政策</h2>
+      <p><strong>《流光回响 / Echoes of Light》</strong>是一款纯单机禅意空间光路与五声音景解谜应用（支持 iPhone 与 iPad）。我们始终致力于保护您的清净体验与个人隐私。</p>
+
+      <h3>1. 零个人数据收集</h3>
+      <p>本应用<strong>无需注册账号</strong>，<strong>不收集、不上传、不共享、不出售</strong>任何个人信息，且<strong>未集成任何第三方统计分析、广告投放或用户画像 SDK</strong>。</p>
+
+      <h3>2. 纯本地设备存储</h3>
+      <ul>
+        <li>您的关卡完成记录、最佳步数、关卡中途续玩快照以及声音/触感/语言偏好，仅通过 Apple 系统原生 <code>UserDefaults</code>（隐私清单声明原因 <code>CA92.1</code>）保存在您的设备本地。</li>
+        <li>卸载应用即可清除设备本地保存的相关数据。</li>
+      </ul>
+
+      <h3>3. 应用内购买（Apple StoreKit 2）</h3>
+      <p>前 10 关（1-1～2-2）免费体验；“完整旅程买断（剩余 70 关）”非消耗型买断商品（<code>com.cairn.refractionsoundscape.fullunlock</code>）及“恢复购买”均完全由 Apple 官方 <strong>StoreKit 2</strong> 系统处理。开发者不会获取或保存您的 Apple ID、银行卡或账单信息。</p>
+
+      <h3>4. 本地 WAV 音景导出</h3>
+      <p>当您主动点击“导出音景 WAV”时，立体声音频（最长 22 秒）完全在设备本地实时合成至系统临时目录，并调用 iOS 原生分享面板由您自行决定保存或分享方式，应用本身不会向任何服务器传输音频数据。</p>
+
+      <h3>5. 无追踪承诺</h3>
+      <p>本应用不进行任何跨应用或跨网站追踪（<code>NSPrivacyTracking = false</code>），亦不收集任何年龄段用户的数据。</p>
+
+      <h3>6. 联系方式</h3>
+      <p>如对本隐私政策有任何疑问，请访问<a href="support.html">技术支持页面</a>或发送邮件至 <a href="mailto:support@cairnstudio.app">support@cairnstudio.app</a>。</p>
+    </section>
+
+    <footer>
+      &copy; 2026 Echoes of Light Studio · <a href="support.html">Support / 技术支持</a>
+    </footer>
+  </div>
+</body>
+</html>

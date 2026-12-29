@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Echoes of Light · 流光回响</title>
+  <style>
+    :root {
+      --bg: #0f1722;
+      --surface: #162131;
+      --border: rgba(245, 207, 134, 0.28);
+      --gold: #f5cf86;
+      --text: #faf6ec;
+      --muted: rgba(250, 246, 236, 0.74);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 32px 18px;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      background: radial-gradient(circle at top, #1b283c 0%, var(--bg) 64%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      width: 100%;
+      max-width: 560px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 40px 28px;
+      text-align: center;
+      box-shadow: 0 22px 48px rgba(0, 0, 0, 0.32);
+    }
+    .eyebrow {
+      font-size: 0.78rem;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 10px;
+    }
+    h1 {
+      font-family: Georgia, "Songti SC", serif;
+      font-weight: 500;
+      font-size: 2rem;
+      margin: 0 0 10px;
+    }
+    p {
+      margin: 0 0 28px;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+    .links {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    a {
+      display: inline-block;
+      padding: 11px 22px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(245, 207, 134, 0.10);
+      color: var(--gold);
+      text-decoration: none;
+      font-size: 0.94rem;
+      font-weight: 500;
+    }
+    a:hover {
+      border-color: var(--gold);
+      background: rgba(245, 207, 134, 0.18);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="eyebrow">iOS &amp; iPadOS · Zen Spatial Puzzle</div>
+    <h1>Echoes of Light · 流光回响</h1>
+    <p>Guide natural sunlight across 10 multi-floor Zen sanctuaries and awaken 16 Oriental instruments in real-time physical synthesis.</p>
+    <div class="links">
+      <a href="support.html">Support / 技术支持</a>
+      <a href="privacy.html">Privacy Policy / 隐私政策</a>
+    </div>
+  </main>
+</body>
+</html>
